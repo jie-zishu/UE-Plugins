@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ImportTool.cpp.obj": [
+			"PerModuleInline.gen.cpp.obj",
+			"ImportTool.cpp.obj",
+			"ImportToolCommands.cpp.obj",
+			"ImportToolStyle.cpp.obj",
+			"WidgetTestA.cpp.obj"
+		]
+	}
+}

@@ -1,0 +1,25 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\source\\importtool\\private\\importtoolstyle.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\ue5_demo\\my_moveanim\\intermediate\\build\\win64\\x64\\my_moveanimeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\importtool\\definitions.importtool.h",
+            "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\source\\importtool\\public\\importtoolstyle.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\slatecore\\public\\styling\\slatestyleregistry.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\engine\\public\\slate\\slategameresources.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\interfaces\\ipluginmanager.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\plugindescriptor.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\custombuildsteps.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\localizationdescriptor.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\moduledescriptor.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\plugindisalloweddescriptor.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\pluginreferencedescriptor.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\projects\\public\\versescope.h",
+            "d:\\program files\\ue5\\ue_5.6\\engine\\source\\runtime\\slatecore\\public\\styling\\slatestylemacros.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

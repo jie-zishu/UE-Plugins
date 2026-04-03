@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\source\\importtool\\private\\importtoolcommands.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\ue5_demo\\my_moveanim\\intermediate\\build\\win64\\x64\\my_moveanimeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.inclorderunreal5_3.h.pch",
+        "Includes": [
+            "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\importtool\\definitions.importtool.h",
+            "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\source\\importtool\\public\\importtoolcommands.h",
+            "e:\\ue5_demo\\my_moveanim\\plugins\\importtool\\source\\importtool\\public\\importtoolstyle.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ImportTool.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"E:/UE5_Demo/My_MoveAnim/Intermediate/Build/Win64/x64/My_MoveAnimEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_3.h.obj"
+"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/Module.ImportTool.cpp.obj"
+"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/ImportTool.cpp.obj"
+"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/ImportToolCommands.cpp.obj"
+"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/ImportToolStyle.cpp.obj"
+"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/WidgetTestA.cpp.obj"
+"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/Default.rc2.res"
+/OUT:"E:/UE5_Demo/My_MoveAnim/Plugins/ImportTool/Intermediate/Build/Win64/x64/UnrealEditor/Development/ImportTool/UnrealEditor-ImportTool.lib"
